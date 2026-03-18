@@ -1,0 +1,7 @@
+id,name,age,city,signup_date,purchase_amount
+1,John Doe,29,Kuala Lumpur,2023-01-10,120
+2,Jane Smith,,KL,2023/02/15,200
+3,Bob Lee,45,Kuala lumpur,2023-03-01,150
+4,Alice Tan,34,,2023-03-15,300
+5,David Wong,thirty,Penang,15-04-2023,250
+6,John Doe,29,Kuala Lumpur,2023-01-10,120

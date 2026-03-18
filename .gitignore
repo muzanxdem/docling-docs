@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Qdrant vector store (large binary files, regenerated on ingest)
+data/qdrant/
+
+# IDE / tooling
+.cursor/
+.claude/
+
+# Misc
+.env
+*.lock
